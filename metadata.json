@@ -1,0 +1,5 @@
+{
+  "name": "Kinetic Voronoi",
+  "description": "An interactive, animated 2D Voronoi diagram where colorful cells evolve as their generating points move in linear paths. Customize the particle count and speed in real-time.",
+  "requestFramePermissions": []
+}
